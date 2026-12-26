@@ -1,0 +1,25 @@
+{
+  "name": "カノカリ期待値算出",
+  "short_name": "カノカリ",
+  "description": "彼女、お借りします カノカリ期待値算出",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1d2350",
+  "theme_color": "#1d2350",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
